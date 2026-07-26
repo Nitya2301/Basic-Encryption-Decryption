@@ -148,5 +148,7 @@ Through this project, I learned:
 ## 👨‍💻 Author
 
 **Nitya Yadav**
-Cybersecurity Intern | Python Developer | Machine Learning Enthusiast
----
+
+Cybersecurity Enthusiast | Python Developer
+
+Internship Project completed as part of the DecodeLabs Cybersecurity Internship.
